@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Workflow"
+  short_description: "Coordinate the full research paper workflow"
+  default_prompt: "Help me identify the current research stage and move the project forward."
